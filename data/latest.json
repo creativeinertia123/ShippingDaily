@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-28T04:37:45+00:00",
-  "take": "Brent’s rebound to $96 on Houthi attacks and tightening physical supplies is the dominant crude signal, with the market increasingly questioning the consensus oversupply narrative and eyeing $100 despite forecasts of a glut. The freight and macro backdrop is less supportive for clean product cracks, as Easyjet’s warning that soaring fuel costs could push more airlines into bankruptcy points to demand destruction in jet, whilst Indonesia mulls its first subsidised fuel price hike since 2022 on a weaker rupiah and high oil. The inventory and positioning angle is thin today, but EIA’s note that Middle East chokepoint oil flows rose 19% in 3Q26 is the one to file away, as it implies longer tonne-miles and a tighter effective tanker supply picture that underpins freight and, by extension, delivered crude economics. The cross-market link to watch is the gasoil-bunker spread, with airline distress and potential Asian subsidy adjustments both pointing to softer middle-distillate demand even as crude rallies. Iraq’s push for a higher OPEC+ quota is the near-term supply risk to monitor, as any concession would undercut the physical tightness that has driven this week’s rally. Watch for follow-through in Brent above $96 and any OPEC+ commentary on Iraqi compliance over the next 24 hours.",
+  "generated_at_utc": "2026-11-29T03:35:16+00:00",
+  "take": "Brent’s rebound to $96 despite consensus oversupply forecasts is the crude story that matters, with the “elusive glut” narrative reinforced by EIA data showing Middle East chokepoint flows up 19% in 3Q26 and Iraq openly lobbying OPEC+ for a higher quota — a combination that keeps the physical market tight whilst paper remains sceptical. The freight and macro theme is the Strait of Hormuz risk premium, with Iran “double tapping” at least six vessels in two months to deter traffic, which transmits directly into war-risk insurance, tanker earnings and the front of the crude curve rather than into refined product cracks. On positioning, the inventory angle is thin — US natural gas storage ended the injection season at 3,810 Bcf, almost 2% above the five-year average, normalising the gas complex whilst crude balances stay hostage to geopolitics. The cross-market link to watch is bunker versus gasoil: any Hormuz escalation lifts HSFO and VLSFO alongside crude, squeezing refining margins even as product demand stays soft. Watch headlines on Iraq’s OPEC+ negotiations and any further Hormuz incidents in the next 24 hours, plus the drip of EIA commentary on conversion losses (34 quads primary to 14 quads delivered) as a slow-burn structural signal for power-sector gas demand.",
   "feeds": [
     {
       "source": "EIA Today in Energy",
@@ -65,6 +65,30 @@
       "count": 8,
       "items": [
         {
+          "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
+          "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
+          "published": "Sat, 28 Nov 2026 16:00:00 -0600",
+          "summary": "The U.S. power grids fail to keep up with surging electricity demand from AI and data centers, industry, and electrification. The grid bottleneck in power transmission is so extreme that it risks undermining America’s grid resilience and economy, and reducing competitiveness and energy affordability, researchers have warned. Soaring power demand contrasts with a deficit in power transmission capac"
+        },
+        {
+          "title": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
+          "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
+          "published": "Sat, 28 Nov 2026 14:00:00 -0600",
+          "summary": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the environmental implications. This year, the Trump administration auctioned the country’s first deep-sea mining leases in federal waters, despite a court ruling that the e"
+        },
+        {
+          "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+          "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+          "published": "Sat, 28 Nov 2026 12:00:00 -0600",
+          "summary": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million pounds of natural uranium concentrate (U3O8) by early next year. The move comes in anticipation of hig"
+        },
+        {
+          "title": "New York Bets $228 Million on the Future of Offshore Wind",
+          "link": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html",
+          "published": "Sat, 28 Nov 2026 10:00:00 -0600",
+          "summary": "New York plans to invest in its port infrastructure as part of long-term plans to develop offshore wind. Preparing the region’s ports will help facilitate offshore wind activities in the future. In November, New York’s Governor Kathy Hochul announced that the state would be investing more than $228 million in five projects to strengthen maritime infrastructure. Improvements to New York’s ports are"
+        },
+        {
           "title": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
           "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
           "published": "Fri, 27 Nov 2026 18:00:00 -0600",
@@ -87,30 +111,6 @@
           "link": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
           "published": "Fri, 27 Nov 2026 11:04:00 -0600",
           "summary": "Brent rebounded to $96 as Houthi attacks and tightening physical supplies raise the prospect of $100 oil despite oversupply forecasts. Friday, November 27, 2026 Oil prices are set to post a slight weekly gain, ending a three-week cold streak, with ICE Brent moving up to $96 per barrel on the back of recurring Houthi strikes on key Saudi energy infrastructure, such as the Jizan and Ras Tanura refin"
-        },
-        {
-          "title": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
-          "link": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
-          "published": "Fri, 27 Nov 2026 11:00:00 -0600",
-          "summary": "More airlines could soon collapse, the boss of Easyjet has warned, as soaring fuel costs push carriers to the brink. Kenton Jarvis, the company’s chief executive, said Easyjet had sought to swerve the surge in jet fuel prices via a process known as hedging, in which fuel contracts are bought in advance to avoid exposure to short-term price volatility. As much as 69 per cent of the firm’s fuel cons"
-        },
-        {
-          "title": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
-          "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Surge-Pushes-Indonesia-to-Mull-First-Subsidized-Fuel-Price-Hike-in-Years.html",
-          "published": "Fri, 27 Nov 2026 10:30:00 -0600",
-          "summary": "Indonesia, the largest economy in Southeast Asia, has discussed hiking the price of subsidized fuel for the first time since 2022, as the weakening local currency and persistently high oil prices weigh on government outlays for funding the subsidies. Indonesia, the world’s fourth-most populous country, hasn’t removed or reduced subsidies for gasoline and fuel amid the Strait of Hormuz crisis. The "
-        },
-        {
-          "title": "Copper Heads for First Weekly Gain Since Early October After 6.5% Surge",
-          "link": "https://oilprice.com/Latest-Energy-News/World-News/Copper-Heads-for-First-Weekly-Gain-Since-Early-October-After-65-Surge.html",
-          "published": "Fri, 27 Nov 2026 09:30:00 -0600",
-          "summary": "Copper on the London Metal Exchange is on track to post the first weekly gain in nearly two months, as prices continued to rally on Friday amid improved risk sentiment. After hitting a record high of over $15,000 per ton on the LME in September, copper prices pulled back sharply over the following weeks, as concerns about global AI investments and the Nvidia spy/love/CEO ousting story dragged AI s"
-        },
-        {
-          "title": "Trump Urges Putin to End Aggression as Europe Braces for U.S. Military Cuts",
-          "link": "https://oilprice.com/Geopolitics/Europe/Trump-Urges-Putin-to-End-Aggression-as-Europe-Braces-for-US-Military-Cuts.html",
-          "published": "Fri, 27 Nov 2026 09:00:00 -0600",
-          "summary": "US President Donald Trump has called on Russian President Vladimir Putin to halt all military aggression in Europe to pave the way for a Ukraine peace deal, even as Washington postpones a major overhaul of its military footprint on the Continent. In a Truth Social post, Trump wrote that during recent talks in China with Putin, he pressed the Russian leader to \"pull back all military aggression aga"
         }
       ]
     },
@@ -118,8 +118,57 @@
       "source": "Splash247",
       "url": "https://splash247.com/feed/",
       "ok": true,
-      "count": 0,
-      "items": []
+      "count": 8,
+      "items": [
+        {
+          "title": "Precious Shipping lines up five-ship buying spree",
+          "link": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
+          "published": "Fri, 27 Nov 2026 17:50:09 +0000",
+          "summary": "Thailand&#8217;s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia&#8217;s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry bulk owner said its wholly owned Singapore subsidiary, PSL Energy, had signed five joint venture agreements with the two companies, paving the way for &#8230;"
+        },
+        {
+          "title": "Marine Alliance snaps up German marine insurance broker Marincon",
+          "link": "https://splash247.com/marine-alliance-snaps-up-german-marine-insurance-broker-marincon/",
+          "published": "Fri, 27 Nov 2026 13:42:53 +0000",
+          "summary": "Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of Marincon GmbH &#38; Co. KG, a marine and transport insurance broker established in 2004. Financial terms of the transaction were not disclosed. Marincon provides insurance services covering protection &#8"
+        },
+        {
+          "title": "Seamec lands fresh DSV charter offshore India",
+          "link": "https://splash247.com/seamec-lands-fresh-dsv-charter-offshore-india/",
+          "published": "Fri, 27 Nov 2026 13:00:00 +0000",
+          "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-built Seamec III at an oilfield off India’s western coast. The vessel will undertake saturation and air &#8230;"
+        },
+        {
+          "title": "Netherlands opens 2GW offshore wind tender",
+          "link": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
+          "published": "Fri, 27 Nov 2026 12:00:00 +0000",
+          "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development permits for the IJmuiden Ver Gamma-A and Gamma-B offshore wind sites. Each site can accommodate a 1GW &#8230;"
+        },
+        {
+          "title": "Navibulgar adds handymax pair to growing China orderbook",
+          "link": "https://splash247.com/navibulgar-adds-handymax-pair-to-growing-china-orderbook/",
+          "published": "Fri, 27 Nov 2026 11:10:25 +0000",
+          "summary": "Bulgarian dry bulk owner Navibulgar has returned to China&#8217;s Yangzijiang Shipbuilding for another pair of handymax bulk carriers, expanding its newbuilding programme to 13 vessels. The Varna-based company has signed up for two 47,000 dwt bulkers at Jiangsu New Yangzi Shipbuilding, with both scheduled for delivery in 2030. Financial terms have not been disclosed. Navibulgar&#8217;s &#8230;"
+        },
+        {
+          "title": "EDT Offshore kicks off fleet renewal with subsea newbuild",
+          "link": "https://splash247.com/edt-offshore-kicks-off-fleet-renewal-with-subsea-newbuild/",
+          "published": "Fri, 27 Nov 2026 11:05:00 +0000",
+          "summary": "Cyprus-based EDT Offshore has ordered a subsea construction vessel at China&#8217;s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities. The Limassol-headquartered owner has signed a contract with the Shanghai-based shipbuilder for a Skipsteknisk-designed energy subsea construction vessel (ESCV), with delivery scheduled for early"
+        },
+        {
+          "title": "Prysmian gets green light for $1bn Greek cable programme",
+          "link": "https://splash247.com/prysmian-gets-green-light-for-1bn-greek-cable-programme/",
+          "published": "Fri, 27 Nov 2026 10:00:00 +0000",
+          "summary": "Italian cabling giant Prysmian has received the go-ahead from Greece’s Independent Power Transmission Operator (IPTO) to proceed with seven electricity interconnection projects worth up to €910m ($998.3m). The notice to proceed covers projects linking the Dodecanese and North Aegean islands to Greece’s national electricity grid under a framework agreement awarded earlier this year. The projects &#"
+        },
+        {
+          "title": "Sallaum Lines seals $60m US shipping deal",
+          "link": "https://splash247.com/sallaum-lines-seals-60m-us-shipping-deal/",
+          "published": "Fri, 27 Nov 2026 09:53:51 +0000",
+          "summary": "Car carrier operator Sallaum Lines has secured a two-year extension to a shipping contract with an undisclosed American manufacturer in a deal worth $60m. The company said it would deploy vessels from its LNG dual-fuel Ocean Class series under the extended agreement. Neither the identity of the customer nor the trade route has been disclosed. &#8230;"
+        }
+      ]
     },
     {
       "source": "Ship & Bunker",
@@ -192,45 +241,45 @@
       "count": 7,
       "items": [
         {
-          "title": "BNY Mellon Strategic Municipals declares $0.03 dividend",
-          "link": "https://seekingalpha.com/news/4677111-bny-mellon-strategic-municipals-declares-0_03-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Fri, 27 Nov 2026 16:27:47 -0500",
+          "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
+          "link": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sat, 28 Nov 2026 19:05:11 -0500",
           "summary": ""
         },
         {
-          "title": "BNY Mellon strategic Municipal bond fund declares $0.03 dividend",
-          "link": "https://seekingalpha.com/news/4677110-bny-mellon-strategic-municipal-bond-fund-declares-0_03-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Fri, 27 Nov 2026 16:24:32 -0500",
+          "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
+          "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sat, 28 Nov 2026 14:39:10 -0500",
           "summary": ""
         },
         {
-          "title": "SA Asks: What's the best-positioned chip stock right now?",
-          "link": "https://seekingalpha.com/news/4677107-sa-asks-whats-the-best-positioned-chip-stock-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Fri, 27 Nov 2026 15:15:51 -0500",
+          "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
+          "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sat, 28 Nov 2026 13:27:39 -0500",
           "summary": ""
         },
         {
-          "title": "Apple faces countersuit from OpenAI for stealing trade secrets - FT",
-          "link": "https://seekingalpha.com/news/4677105-apple-faces-countersuit-from-openai-for-stealing-trade-secrets---ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Fri, 27 Nov 2026 14:24:52 -0500",
+          "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
+          "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sat, 28 Nov 2026 12:22:49 -0500",
           "summary": ""
         },
         {
-          "title": "SA Asks: What's the best gold play right now for investors?",
-          "link": "https://seekingalpha.com/news/4677104-sa-asks-whats-the-best-gold-play-right-now-for-investors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Fri, 27 Nov 2026 14:22:07 -0500",
+          "title": "Real estate stocks jump amid broader market optimism",
+          "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sat, 28 Nov 2026 12:00:59 -0500",
           "summary": ""
         },
         {
-          "title": "Energy Fuels gains 11% as peers and the broader market rise",
-          "link": "https://seekingalpha.com/news/4677102-energy-fuels-gains-11-percent-as-peers-and-the-broader-market-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Fri, 27 Nov 2026 14:10:52 -0500",
+          "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
+          "link": "https://seekingalpha.com/news/4677103-insider-trades-palantir-walmart-home-depot-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sat, 28 Nov 2026 11:03:28 -0500",
           "summary": ""
         },
         {
-          "title": "FuelCell Energy climbs 8% alongside broad market rally",
-          "link": "https://seekingalpha.com/news/4677101-fuelcell-energy-climbs-8-percent-alongside-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Fri, 27 Nov 2026 14:08:46 -0500",
+          "title": "Black Friday online sales hit $13.1B, topping estimates: Adobe Analytics",
+          "link": "https://seekingalpha.com/news/4677120-black-friday-online-sales-hit-131b-topping-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sat, 28 Nov 2026 10:48:57 -0500",
           "summary": ""
         }
       ]
@@ -298,52 +347,52 @@
       "count": 8,
       "items": [
         {
-          "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-          "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-          "published": "Sat, 28 Nov 2026 00:00:00 GMT",
-          "summary": "“Given my age, I never make a major new purchase without thinking about the future.”"
+          "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+          "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+          "published": "Sat, 28 Nov 2026 22:30:00 GMT",
+          "summary": "“Our financial and healthcare situation has become increasingly concerning.”"
         },
         {
-          "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-          "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-          "published": "Fri, 27 Nov 2026 23:30:00 GMT",
-          "summary": "Doing nothing and maintaining an even temperament is often the work of gods."
+          "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+          "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+          "published": "Sat, 28 Nov 2026 22:15:00 GMT",
+          "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”"
         },
         {
-          "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-          "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-          "published": "Fri, 27 Nov 2026 23:15:00 GMT",
-          "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing."
-        },
-        {
-          "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-          "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-          "published": "Fri, 27 Nov 2026 20:16:00 GMT",
-          "summary": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026."
-        },
-        {
-          "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-          "link": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-          "published": "Fri, 27 Nov 2026 19:55:00 GMT",
-          "summary": "Medicare Advantage is starting to lose its all-in-one benefit."
-        },
-        {
-          "title": "The warnings behind this week’s stock-market rally",
-          "link": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-          "published": "Fri, 27 Nov 2026 18:40:00 GMT",
-          "summary": "Also in Weekend Reads: Important tips for Medicare enrollment, how to spot online shopping scams and marital advice from The Moneyist."
-        },
-        {
-          "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-          "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-          "published": "Fri, 27 Nov 2026 17:04:00 GMT",
-          "summary": "Luxury Advent calendars in particular — which can run hundreds of dollars — have seen a spike in sales. Here’s why."
+          "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+          "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+          "published": "Sat, 28 Nov 2026 18:15:00 GMT",
+          "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”"
         },
         {
           "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
           "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-          "published": "Fri, 27 Nov 2026 16:00:00 GMT",
+          "published": "Sat, 28 Nov 2026 18:03:00 GMT",
           "summary": "“Retirement is a financial status, not an age.”"
+        },
+        {
+          "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+          "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+          "published": "Sat, 28 Nov 2026 16:00:00 GMT",
+          "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?"
+        },
+        {
+          "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+          "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+          "published": "Sat, 28 Nov 2026 15:30:00 GMT",
+          "summary": "“My wife stopped working outside the home in 1970.”"
+        },
+        {
+          "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+          "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+          "published": "Sat, 28 Nov 2026 15:00:00 GMT",
+          "summary": "“Given my age, I never make a major new purchase without thinking about the future.”"
+        },
+        {
+          "title": "What’s the most tax-efficient way to donate to charity?",
+          "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+          "published": "Sat, 28 Nov 2026 14:27:00 GMT",
+          "summary": "How to make your donations beneficial for both you and the recipient"
         }
       ]
     },
@@ -354,52 +403,52 @@
       "count": 8,
       "items": [
         {
-          "title": "Wave of cyber incidents rattles western economies",
-          "link": "https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77?syn-25a6b1a6=1",
-          "published": "Fri, 27 Nov 2026 16:19:21 GMT",
-          "summary": "UK Department for Work and Pensions, Fifa and the US Treasury among institutions hit by outages as concerns grow over threat from AI"
+          "title": "The Russian billionaire with a secret stake in Tether",
+          "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+          "published": "Sat, 28 Nov 2026 17:00:05 GMT",
+          "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant"
         },
         {
-          "title": "Can AI crack encryption?",
-          "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-          "published": "Fri, 27 Nov 2026 18:16:51 GMT",
-          "summary": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce"
+          "title": "AI agents are coming for big business",
+          "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+          "published": "Sat, 28 Nov 2026 05:00:14 GMT",
+          "summary": "The technology could unleash much greater competition. But users are wary of giving away too much"
         },
         {
-          "title": "Trump’s Nvidia intervention has a cost for US stocks",
-          "link": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-          "published": "Fri, 27 Nov 2026 18:26:25 GMT",
-          "summary": "Political meddling has already rubbed some of the gloss off the dollar and US Treasuries. Now it is hitting equities"
+          "title": "China’s green energy trading revolution",
+          "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+          "published": "Sun, 29 Nov 2026 01:16:40 GMT",
+          "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption"
         },
         {
-          "title": "AI and the decryption nightmare",
-          "link": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1",
-          "published": "Fri, 27 Nov 2026 18:18:27 GMT",
-          "summary": "New breakthroughs call for faster upgrades to security, not panic"
+          "title": "‘Only in America’ and other good lies",
+          "link": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1",
+          "published": "Sat, 28 Nov 2026 05:00:32 GMT",
+          "summary": "Diverse societies need noble myths to keep them whole"
         },
         {
-          "title": "US tech stocks rise in latest market swing",
-          "link": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-          "published": "Fri, 27 Nov 2026 20:08:09 GMT",
-          "summary": "All-powerful AI trade has been eclipsed by wild moves in a market struggling to price future earnings"
+          "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+          "link": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+          "published": "Sat, 28 Nov 2026 05:00:41 GMT",
+          "summary": "At least six vessels have been victims of ‘double tapping’ in the past two months"
         },
         {
-          "title": "First principles to cling to when markets convulse",
-          "link": "https://www.ft.com/content/839c7d2c-adad-4e70-9abd-3cd5bdf5e09e?syn-25a6b1a6=1",
-          "published": "Fri, 27 Nov 2026 12:32:08 GMT",
-          "summary": "If you haven’t a clue what to do right now, stick to the investment basics"
+          "title": "US military repelled drones at RAF base",
+          "link": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+          "published": "Sat, 28 Nov 2026 05:00:41 GMT",
+          "summary": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month"
         },
         {
-          "title": "Kirkland & Ellis under fire from private equity backers over sell-to-yourself deals",
-          "link": "https://www.ft.com/content/5cc534e6-d461-4fc7-a744-b938e54eee1d?syn-25a6b1a6=1",
-          "published": "Fri, 27 Nov 2026 05:00:23 GMT",
-          "summary": "Lawyers say contracts for so-called continuation vehicles remove investors’ right to sue in event of dispute"
+          "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+          "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+          "published": "Sat, 28 Nov 2026 21:17:06 GMT",
+          "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results"
         },
         {
-          "title": "S&P cuts France outlook to negative",
-          "link": "https://www.ft.com/content/4e16110a-9604-4455-8557-4edece5df01a?syn-25a6b1a6=1",
-          "published": "Fri, 27 Nov 2026 22:45:36 GMT",
-          "summary": "Rating agency says political instability will make it harder for the country to tackle its public deficit"
+          "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
+          "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
+          "published": "Sat, 28 Nov 2026 10:14:12 GMT",
+          "summary": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas"
         }
       ]
     },
