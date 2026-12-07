@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-06T03:45:01+00:00",
-  "take": "Gazprom’s expected January 2027 opening of a second 828-kilometre pipeline route to China, coinciding with the EU’s full ban on Russian LNG, matters for crude and products because it hardens the eastward redirection of Russian molecules and keeps European gas-to-oil substitution risk alive into the winter. The Panama Canal’s reimposition of draught restrictions after the driest November on record is the freight theme to watch, as tighter transits lengthen voyage times and lift tonne-miles for product and crude carriers routing around the constraint. The inventory and positioning angle is thin today, with the US rig count unchanged for a second consecutive week and no fresh stock data, so the market leans on flow signals such as the 19% third-quarter increase in Middle East chokepoint oil shipments. The cross-market link sits between bunker and gasoil: IMO decarbonisation talks going backwards in London, alongside Paris efforts against Russia’s shadow fleet and Moscow’s accelerated reflagging, keeps the compliant-fuel spread and bunker premiums supported whilst compliance risk rises for older tonnage. Watch the Panama transit slots and any further draught guidance over the next 24 hours, alongside headlines from the Paris shadow-fleet conference and confirmation of the Gazprom pipeline timing, as these set the tone for freight and products at the Monday open.",
+  "generated_at_utc": "2026-12-07T04:06:28+00:00",
+  "take": "Oil holds steady as Middle East attacks offset supply glut concerns, with the closure of the Strait of Hormuz and ongoing geopolitical challenges now expected by several international organisations to permanently reshape global energy markets, keeping a firm geopolitical risk premium under crude whilst capping the downside from oversupply. Europe faces its toughest winter energy test since 2022 as a colder-than-normal winter and insufficient storage plans push gas prices higher, whilst Asia turns to coal as prohibitive LNG prices drive imports lower in the two biggest importing regions, normalising gas-to-oil switching risk into distillate and fuel oil demand. The flow angle sits with the EIA's read that collective oil shipments through key Middle East chokepoints rose 19% in 3Q26, a reminder that physical barrels are still moving through the region even as the Hormuz narrative hardens. The cross-market link is the dollar, which is back on an AI boom and a reversal in US rate expectations, a stronger greenback that mechanically pressures dollar-denominated crude and bunker economics just as European gas tightness supports gasoil cracks. Watch for any escalation around the Strait of Hormuz following the friendly-fire downing of a US F-16 over the waterway, alongside the January 2027 start of Gazprom's second 828-kilometre pipeline route to China as the EU's Russian LNG ban takes full effect.",
   "feeds": [
     {
       "source": "EIA Today in Energy",
@@ -65,6 +65,30 @@
       "count": 8,
       "items": [
         {
+          "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+          "link": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+          "published": "Sun, 06 Dec 2026 16:00:00 -0600",
+          "summary": "Imports of liquefied natural gas this year are set to decline in the two biggest importing regions as prices have often become prohibitive as a result of the war in the Middle East. The bad news for Europe: it will have to keep buying LNG, even at higher prices, because unlike Asia, it cannot switch a lot of its power generation to coal. Asia is the world’s biggest LNG importer, continentally spea"
+        },
+        {
+          "title": "Europe Faces Its Toughest Winter Energy Test Since 2022",
+          "link": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
+          "published": "Sun, 06 Dec 2026 14:00:00 -0600",
+          "summary": "A colder-than-normal winter and insufficient storage plans could lead to higher energy bills in Europe this winter as gas prices continue to rise. While the region is expected to avoid shortages, many countries will likely pay higher gas prices. Europe entered the winter heating season in November with its lowest natural gas storage levels since 2013, according to the International Energy Agency ("
+        },
+        {
+          "title": "London's AI Boom Is Short on Jobs, Oxford Economics Warns",
+          "link": "https://oilprice.com/Energy/Energy-General/Londons-AI-Boom-Is-Short-on-Jobs-Oxford-Economics-Warns.html",
+          "published": "Sun, 06 Dec 2026 12:00:00 -0600",
+          "summary": "A boom in AI spending is making London the “engine of the UK’s growth” once again, economists have said, as the country is set to benefit from higher investment than European peers. Oxford Economics analysis has suggested that a rise in investment on information and communications (ICT) will benefit London’s economy having found that activity related to AI was “highly concentrated” in the capital "
+        },
+        {
+          "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+          "link": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+          "published": "Sun, 06 Dec 2026 10:00:00 -0600",
+          "summary": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations on trade through the waterway were initially expected to encourage companies to reroute energy trade only temporarily, several months of restrictions have revealed widespread vulne"
+        },
+        {
           "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
           "link": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
           "published": "Sat, 05 Dec 2026 18:00:00 -0600",
@@ -87,30 +111,6 @@
           "link": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
           "published": "Sat, 05 Dec 2026 12:00:00 -0600",
           "summary": "The world’s oceans hold an unfathomably vast amount of energy potential. At a time when the world’s energy assets and planetary boundaries are being stretched to their limit by the artificial intelligence boom and continued economic development, tapping into that energy via tidal and wave energy technologies could be an essential strategy for energy security as well as climate change mitigation. I"
-        },
-        {
-          "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
-          "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
-          "published": "Sat, 05 Dec 2026 10:00:00 -0600",
-          "summary": "President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development. Over the last two years, Trump has tried to restrict the deployment of green energy through various executive orders and by reforming the energy sector as part of his One Big Beautiful Bill Act. While he has mainly focused on cancelling wind projects, solar"
-        },
-        {
-          "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
-          "link": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
-          "published": "Fri, 04 Dec 2026 17:00:00 -0600",
-          "summary": "The production of lithium underpins the entire clean energy transition. The ‘white gold’ is essential in a wide range of clean energy tech components, but most critically is an essential ingredient in the batteries that are enabling the advance of electrification at a global scale. Lithium-ion batteries power electric vehicles, grid-scale energy storage, and smaller solar-plus-battery energy syste"
-        },
-        {
-          "title": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
-          "link": "https://oilprice.com/Metals/Commodities/Earths-Ores-Beat-Most-Asteroids-a-New-Space-Mining-Report-Finds.html",
-          "published": "Fri, 04 Dec 2026 15:00:00 -0600",
-          "summary": "Interlune, a Seattle startup that has yet to land anything on the Moon, says it holds nearly $500 million in binding agreements to sell helium-3, an isotope it plans to scoop out of lunar soil. Most of the buyers, according to the company's July release, make the refrigerators that keep quantum computers cold. Asteroid mining, by contrast, has yet to reach commercial production, and a report this "
-        },
-        {
-          "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
-          "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
-          "published": "Fri, 04 Dec 2026 12:32:00 -0600",
-          "summary": "The total number of active drilling rigs for oil and gas in the United States stayed the same for the second week in a row, according to new data that Baker Hughes published Friday. The total rig count in the US remains at 607, up 58 from this same time last year. The number of active oil rigs stayed at 470 during the latest reporting period, according to the data. This is 57 above this same time "
         }
       ]
     },
@@ -118,57 +118,8 @@
       "source": "Splash247",
       "url": "https://splash247.com/feed/",
       "ok": true,
-      "count": 8,
-      "items": [
-        {
-          "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
-          "link": "https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/",
-          "published": "Fri, 04 Dec 2026 09:25:55 +0000",
-          "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more than six months without electricity, heating or hot water, with cabin temperatures dropping to 7°C. Some &#8230;"
-        },
-        {
-          "title": "Germany moves to let developers hand back offshore wind sites",
-          "link": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/",
-          "published": "Fri, 04 Dec 2026 09:00:00 +0000",
-          "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy minister Katherina Reiche, aims to prevent stalled developments from leaving offshore grid infrastructure unused and &#8230;"
-        },
-        {
-          "title": "IMO climate talks go backwards as petrostates tighten their grip",
-          "link": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
-          "published": "Fri, 04 Dec 2026 07:30:53 +0000",
-          "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of regulatory uncertainty and the prospect of a watered-down global climate framework. The same coalition of oil-producing nations, led by Saudi Arabia, the US and Russia, that frustrated &#823"
-        },
-        {
-          "title": "UN chief warns shipping insecurity risks fuelling further global conflict",
-          "link": "https://splash247.com/un-chief-warns-shipping-insecurity-risks-fuelling-further-global-conflict/",
-          "published": "Fri, 04 Dec 2026 07:15:33 +0000",
-          "summary": "The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade risks sowing the seeds of further conflict around the world. The high-level debate, convened by Liberia and chaired by its president, Joseph Nyuma Boakai, focused on protecting civilian &#8230;"
-        },
-        {
-          "title": "Splash Wrap: Another year of uncertainty beckons",
-          "link": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/",
-          "published": "Fri, 04 Dec 2026 07:00:10 +0000",
-          "summary": "Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London this week saw accusations of an “oil mafia” holding up shipping’s decarbonisation legislation, with the adoption of the Net-Zero Framework delayed yet again. The wars in &#8230;"
-        },
-        {
-          "title": "Driest November on record forces Panama Canal to backtrack",
-          "link": "https://splash247.com/driest-november-on-record-forces-panama-canal-to-backtrack/",
-          "published": "Fri, 04 Dec 2026 06:45:29 +0000",
-          "summary": "Less than a month after restoring its maximum allowable draught, the Panama Canal is reimposing restrictions on shipping following the driest November in the waterway’s recorded history, with meteorologists warning that the worst effects of El Niño could still lie ahead. The Panama Canal Authority (ACP) has advised shipowners that from December 27 the maximum &#8230;"
-        },
-        {
-          "title": "Paris talks target shadow fleet as Russia fast-tracks reflagging",
-          "link": "https://splash247.com/paris-talks-target-shadow-fleet-as-russia-fast-tracks-reflagging/",
-          "published": "Fri, 04 Dec 2026 06:30:55 +0000",
-          "summary": "Britain and France will host a major international conference in Paris today aimed at stepping up the fight against Russia’s shadow fleet, as Moscow moves to accelerate the registration of ships under its own flag and growing numbers of sanctioned tankers divert around Great Britain. Thirty-seven foreign delegations are expected in the French capital, alongside &#8230;"
-        },
-        {
-          "title": "Open-hatch bulker capacity set to double",
-          "link": "https://splash247.com/open-hatch-bulker-capacity-set-to-double/",
-          "published": "Fri, 04 Dec 2026 06:00:00 +0000",
-          "summary": "China’s emergence as a major exporter of dry bulk and breakbulk cargoes is driving a revival of open-hatch bulkers, with the next generation of ships threatening to blur the boundaries between several traditional shipping sectors. Research published this week by BRS Shipbrokers shows 98 open-hatch vessels of between 68,000 and 100,000 dwt, totalling 8.1m dwt, &#8230;"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "source": "Ship & Bunker",
@@ -241,45 +192,45 @@
       "count": 7,
       "items": [
         {
-          "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
-          "link": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 05 Dec 2026 20:44:47 -0500",
+          "title": "Bitcoin security fears spur push for cryptographic overhaul",
+          "link": "https://seekingalpha.com/news/4679813-bitcoin-security-fears-spur-push-for-cryptographic-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 06 Dec 2026 21:31:34 -0500",
           "summary": ""
         },
         {
-          "title": "Key deals this week: HSY, TRGP, SSNLF and more",
-          "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 05 Dec 2026 15:15:42 -0500",
+          "title": "Taiwan shares slide as Nvidia shipment review deepens AI concerns",
+          "link": "https://seekingalpha.com/news/4679812-taiwan-shares-slide-as-nvidia-shipment-review-deepens-ai-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 06 Dec 2026 21:25:49 -0500",
           "summary": ""
         },
         {
-          "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
-          "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 05 Dec 2026 15:05:32 -0500",
+          "title": "DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny",
+          "link": "https://seekingalpha.com/news/4679811-doj-probes-former-megaspeed-executive-as-nvidia-faces-congressional-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 06 Dec 2026 19:00:52 -0500",
           "summary": ""
         },
         {
-          "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
-          "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 05 Dec 2026 14:44:24 -0500",
+          "title": "Oil holds steady as Middle East attacks offset supply glut concerns",
+          "link": "https://seekingalpha.com/news/4679810-oil-holds-steady-as-middle-east-attacks-offset-supply-glut-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 06 Dec 2026 18:36:06 -0500",
           "summary": ""
         },
         {
-          "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
-          "link": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 05 Dec 2026 14:04:47 -0500",
+          "title": "Rising NFL costs test fans’ loyalty and spending limits",
+          "link": "https://seekingalpha.com/news/4679809-rising-nfl-costs-test-fans-loyalty-and-spending-limits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 06 Dec 2026 18:30:24 -0500",
           "summary": ""
         },
         {
-          "title": "SA Asks: What are the most attractive biotech stocks right now?",
-          "link": "https://seekingalpha.com/news/4679698-sa-asks-what-are-the-most-attractive-biotech-stocks-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 05 Dec 2026 14:00:38 -0500",
+          "title": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls",
+          "link": "https://seekingalpha.com/news/4679808-lawmakers-press-lutnick-on-nvidia-exports-weigh-tighter-chip-controls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 06 Dec 2026 18:21:55 -0500",
           "summary": ""
         },
         {
-          "title": "Top energy decliners in November as lower oil prices weigh",
-          "link": "https://seekingalpha.com/news/4678788-top-energy-decliners-in-november-as-lower-oil-prices-weigh?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 05 Dec 2026 13:05:37 -0500",
+          "title": "Here are the major earnings before the open Monday",
+          "link": "https://seekingalpha.com/news/4679780-here-are-the-major-earnings-before-the-open-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 06 Dec 2026 18:00:29 -0500",
           "summary": ""
         }
       ]
@@ -343,10 +294,58 @@
     {
       "source": "MarketWatch",
       "url": "https://feeds.marketwatch.com/marketwatch/topstories/",
-      "ok": false,
-      "count": 0,
-      "items": [],
-      "error": "400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories/"
+      "ok": true,
+      "count": 8,
+      "items": [
+        {
+          "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+          "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+          "published": "Mon, 07 Dec 2026 02:37:00 GMT",
+          "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst."
+        },
+        {
+          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+          "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+          "published": "Sun, 06 Dec 2026 23:30:00 GMT",
+          "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance."
+        },
+        {
+          "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+          "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+          "published": "Sun, 06 Dec 2026 23:15:00 GMT",
+          "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”"
+        },
+        {
+          "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+          "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+          "published": "Sun, 06 Dec 2026 23:00:00 GMT",
+          "summary": "“I’ve read that this strategy is not always as successful as it sounds.”"
+        },
+        {
+          "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+          "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+          "published": "Sun, 06 Dec 2026 22:46:00 GMT",
+          "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
+        },
+        {
+          "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+          "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+          "published": "Sun, 06 Dec 2026 18:41:00 GMT",
+          "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits."
+        },
+        {
+          "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+          "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+          "published": "Sun, 06 Dec 2026 18:39:00 GMT",
+          "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short"
+        },
+        {
+          "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+          "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+          "published": "Sun, 06 Dec 2026 18:30:00 GMT",
+          "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”"
+        }
+      ]
     },
     {
       "source": "Financial Times",
@@ -355,52 +354,52 @@
       "count": 8,
       "items": [
         {
-          "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-          "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-          "published": "Sat, 05 Dec 2026 19:33:59 GMT",
-          "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems"
+          "title": "Israel’s Eisenkot says he can form government",
+          "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+          "published": "Sun, 06 Dec 2026 21:30:14 GMT",
+          "summary": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure"
         },
         {
-          "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-          "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-          "published": "Sat, 05 Dec 2026 12:00:09 GMT",
-          "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident"
+          "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+          "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+          "published": "Sun, 06 Dec 2026 05:00:15 GMT",
+          "summary": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks"
         },
         {
-          "title": "Warren Buffett and the triumph of the casino",
-          "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-          "published": "Sat, 05 Dec 2026 05:00:56 GMT",
-          "summary": "Value still matters in an era of frothy technology stocks and social media hype"
+          "title": "The mighty dollar is back",
+          "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+          "published": "Sun, 06 Dec 2026 05:00:07 GMT",
+          "summary": "AI boom and a reversal in US interest rate expectations drive sharp turnaround in the greenback"
         },
         {
-          "title": "Suffer more to savour more",
-          "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
-          "published": "Sat, 05 Dec 2026 05:00:57 GMT",
-          "summary": "The case for winter and other hardships"
+          "title": "How Poland caught up with Japan and Britain",
+          "link": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+          "published": "Sun, 06 Dec 2026 12:00:07 GMT",
+          "summary": "Economic liberalisation has underpinned the nation’s quiet ascent"
         },
         {
-          "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-          "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-          "published": "Sat, 05 Dec 2026 09:50:43 GMT",
-          "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says"
+          "title": "Wall Street begins 23-hour trading",
+          "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+          "published": "Mon, 07 Dec 2026 03:09:20 GMT",
+          "summary": "Start of US stock exchange activity moves up to Asia morning"
         },
         {
-          "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-          "link": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-          "published": "Sat, 05 Dec 2026 21:31:08 GMT",
-          "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper"
+          "title": "StanChart suffers digital outage while upgrading security systems",
+          "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+          "published": "Sun, 06 Dec 2026 15:39:40 GMT",
+          "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa"
         },
         {
-          "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
-          "link": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-          "published": "Sat, 05 Dec 2026 15:37:42 GMT",
-          "summary": "American Ventures Global X hopes to eventually manage $1bn across its various strategies"
+          "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
+          "link": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
+          "published": "Mon, 07 Dec 2026 01:40:27 GMT",
+          "summary": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration"
         },
         {
-          "title": "US military executes Fort Hood murderer by firing squad",
-          "link": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-          "published": "Sat, 05 Dec 2026 21:07:45 GMT",
-          "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009"
+          "title": "Crashed US F-16 was mistakenly shot down by American aircraft",
+          "link": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+          "published": "Sun, 06 Dec 2026 21:28:58 GMT",
+          "summary": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz"
         }
       ]
     },
