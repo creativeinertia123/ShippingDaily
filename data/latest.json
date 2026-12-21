@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-20T01:44:36+00:00",
-  "take": "Houthi claims of attacks on two Saudi refineries, two power stations and a gas plant are the headline that matters for crude and products, since any confirmed damage to refining capacity tightens the product side first and pulls crude along with it, whilst the Senate's passage of a farm bill allowing year-round E15 gasoline adds a structural demand leg for US gasoline blending. On the shipping side, Germany's threat to board uncooperative Russian shadow fleet vessels in the Baltic is the transmission channel to watch, as enforcement risk on that trade raises tonne-miles and insurance costs for displaced barrels, and Avenir LNG's order for two LNG bunker vessels in China with nine years of employment secured on the first ship signals continued build-out of the alternative bunker fuel supply chain. The positioning angle is thin on hard numbers today, but the refinery attack claim lands into a market where product cracks have been the cleaner expression of geopolitical risk, and the FT Alphaville note on Bessent's \"stealth QE\" going into overdrive with funding market stresses already showing is the macro tell that liquidity, not fundamentals, may be setting the marginal bid. The cross-market link to watch is bunker versus gasoil: LNG bunker capacity expansion and shadow fleet enforcement risk both push the VLSFO/gasoil spread and Singapore bunker differentials in opposite directions depending on which dominates. Over the next 24 hours, watch for Saudi confirmation or denial of refinery damage and any pricing response in product cracks, plus whether European governments move from threatening to actually boarding shadow fleet tonnage, whilst the Iran stand-off threatening the US defence bill keeps a geopolitical floor under the crude curve.",
+  "generated_at_utc": "2026-12-21T01:55:35+00:00",
+  "take": "Crude exports through the Strait of Hormuz have rebounded ten months after the shock, but at a cost, with India’s energy map being redrawn as it diversifies away from Middle Eastern LNG and Pakistan’s solar boom shielding it from the disruption — the read-across is that Gulf supply routes are functioning but at higher freight and insurance cost, which keeps a floor under delivered crude and product differentials even as headline availability normalises. On the freight side, the dry bulk sale-and-purchase tape is active with Ernst Russ tripling its bulker fleet via two modern handymax vessels fixed to Cargill for five years and Peter Döhle buying a modern Japanese-built handymax, whilst COSCO moves to pool multipurpose fleets and lines up a $1.2bn nine-vessel car carrier spree — sustained handymax demand from commodity traders signals continued tonne-mile support and firm period rates, which feed into the broader freight cost structure that underpins product arbitrage economics. The positioning angle is thin on hard inventory data today, but the Cargill five-year fixture is a clear signal that physical traders are locking in forward freight exposure rather than staying spot, and the Keppel $957m jackup sale to an Apollo-backed fund points to capital rotating out of offshore into other energy-linked assets. The cross-market link to watch is the freight-versus-product spread: firm handymax and multipurpose rates raise the cost of moving clean products and bunkers, so any softening in gasoil cracks versus a firm bunker market would squeeze refining margins on delivered barrels. Also on the macro radar, FT Alphaville flags Scott Bessent’s “stealth QE” going into overdrive and already causing funding market stresses, which if it tightens dollar liquidity could pressure emerging-market crude buyers and freight financing costs. In the next 24 hours, watch for any Hormuz transit or insurance updates following the rebound headlines, plus confirmation of further handymax fixtures and whether funding-market stress spills into dollar-denominated freight and commodity trade finance.",
   "feeds": [
     {
       "source": "EIA Today in Energy",
@@ -16,6 +16,30 @@
       "ok": true,
       "count": 8,
       "items": [
+        {
+          "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+          "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+          "published": "Sun, 20 Dec 2026 18:00:00 -0600",
+          "summary": "Middle East oil exporters have shown remarkable flexibility and inventiveness in pushing their crude cargoes out of the Strait of Hormuz ten months after the mother of all shocks hit the market. Thanks to shuttle-shipping and ship-to-ship (STS) transfers in the Gulf of Oman, crude oil exports out of the Persian Gulf have rebounded to near pre-war volumes, prompting analysts to expect an oil glut t"
+        },
+        {
+          "title": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
+          "link": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
+          "published": "Sun, 20 Dec 2026 16:00:00 -0600",
+          "summary": "India, known for its strong refining industry, has long depended on imports from the Middle East for most of its liquefied natural gas (LNG). However, the war in Iran and the broader Middle East conflict have led India to rapidly diversify its energy imports over the last year. At the beginning, this appeared to be a temporary fix to ensure supplies. However, over time, the diversification could r"
+        },
+        {
+          "title": "Geothermal Can't Match Wind or Solar on Cost, So Why Is Everyone Piling In?",
+          "link": "https://oilprice.com/Energy/Energy-General/Geothermal-Cant-Match-Wind-or-Solar-on-Cost-So-Why-Is-Everyone-Piling-In.html",
+          "published": "Sun, 20 Dec 2026 12:00:00 -0600",
+          "summary": "Iceland is the global poster child for geothermal energy, which provides nearly one-third of the country’s electricity and helps to heat more than 90 percent of its homes. The island nation is naturally suited for production of the clean energy source thanks to numerous geological anomalies that bring the heat from the earth’s core up to the surface in the form of natural vents, geysers and hot sp"
+        },
+        {
+          "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+          "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
+          "published": "Sun, 20 Dec 2026 10:00:00 -0600",
+          "summary": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions following the U.S.-Israeli attack on Iran in February and subsequent restrictions on transit through the key Strait of Hormuz, Pakistan is aiming to transition away from fossil fuel impo"
+        },
         {
           "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
           "link": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
@@ -39,30 +63,6 @@
           "link": "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html",
           "published": "Sat, 19 Dec 2026 12:00:00 -0600",
           "summary": "E-waste is the fastest-growing solid waste stream on the planet. The amount of electronic waste that the world throws away every year is growing at a rate five times faster than the rate of recycling these materials. In 2022, the world threw a record 62 million metric tons of electronics into the trash, a staggering 82 percent increase compared to 2010 levels. And the problem is only going to keep"
-        },
-        {
-          "title": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
-          "link": "https://oilprice.com/Energy/Energy-General/Australias-Largest-Untapped-Gas-Resource-Faces-a-Funding-Crunch.html",
-          "published": "Sat, 19 Dec 2026 10:00:00 -0600",
-          "summary": "Woodside got its Australian North West Shelf (NWS) Project operating license extended until 2070 last year, which could allow it to process third-party gas, such as from the Browse Basin, if broader development proposals are approved. However, environmentalists are concerned over what this extension may mean for Australia’s long-term climate goals. Woodside started exporting LNG from NWS in 1989, "
-        },
-        {
-          "title": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
-          "link": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
-          "published": "Fri, 18 Dec 2026 17:00:00 -0600",
-          "summary": "Elon Musk wants to build a million data centers in space by 2040, and the United States has already approved the launch of one million data rockets to help make that dream become a reality. Just how much energy and money will it take to power such a lofty goal? And where will it all come from? Data centers have quickly become the object of bipartisan hatred in the United States. They’re sprawling,"
-        },
-        {
-          "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
-          "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-          "published": "Fri, 18 Dec 2026 15:30:00 -0600",
-          "summary": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery or the gas plant. The group targeted a refinery and power station in Riyadh, Houthi military spokesman Yahya Saree said, along with another refinery an"
-        },
-        {
-          "title": "The Question Man’s Uncomfortable Truths About the Future of Energy",
-          "link": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
-          "published": "Fri, 18 Dec 2026 14:00:00 -0600",
-          "summary": "Not long ago, a financial prognosticator admitted that, statistically speaking, annual forecasts made by overpaid Wall Streeters were consistently way off the mark. So why do they do it? Because all their competitors do it? Well, despite that intro, it is year-end, and our in-house pundit. The Question Man (TQM) is ready to pontificate. Us— Could you talk about the future of oil? TQM—For the long "
         }
       ]
     },
@@ -73,52 +73,52 @@
       "count": 8,
       "items": [
         {
-          "title": "2026: The year shipping monetised mayhem",
-          "link": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
-          "published": "Fri, 18 Dec 2026 09:55:00 +0000",
-          "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China&#8217;s accession to the World Trade Organization in December 2001. The collapse of Lehman Brothers in September &#8230;"
+          "title": "COSCO moves to pool multipurpose fleets",
+          "link": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/",
+          "published": "Sun, 20 Dec 2026 20:14:48 +0000",
+          "summary": "China&#8217;s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured board approval to establish the operation with sister company COSCO Shipping Bulk under an initial two-year agreement. The specialise"
         },
         {
-          "title": "Avenir LNG returns to China for bunker newbuild brace",
-          "link": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/",
-          "published": "Fri, 18 Dec 2026 09:54:16 +0000",
-          "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong CIMC Sinopacific Offshore &#38; Engineering (CIMC SOE) for a pair of 12,500 cu &#8230;"
+          "title": "Ernst Russ triples bulker fleet with Cargill-backed double",
+          "link": "https://splash247.com/ernst-russ-triples-bulker-fleet-with-cargill-backed-double/",
+          "published": "Sun, 20 Dec 2026 20:12:49 +0000",
+          "summary": "German shipowner Ernst Russ has stepped up its diversification into dry bulk with the acquisition of two modern handymax bulkers, both fixed to commodities giant Cargill for five years. The Hamburg-based outfit has struck deals for two 2024-built, 40,500 dwt vessels, taking its bulker fleet to three ships alongside the handysize Rubina. The acquisitions are &#8230;"
         },
         {
-          "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
-          "link": "https://splash247.com/mixed-fortunes-for-orsted-on-two-irish-sea-wind-farms/",
-          "published": "Fri, 18 Dec 2026 09:40:00 +0000",
-          "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to develop the site, which could host up to 1.5GW &#8230;"
+          "title": "Karpowership lands two-vessel deal in Venezuela",
+          "link": "https://splash247.com/karpowership-lands-two-vessel-deal-in-venezuela/",
+          "published": "Sun, 20 Dec 2026 20:09:09 +0000",
+          "summary": "Turkey’s Karpowership has secured a deal to deploy two of its floating power plants in Venezuela, expanding its presence in South America. The Istanbul-based outfit, part of Karadeniz Holding, has signed agreements with Venezuelan state-owned electricity utility Corpoelec to supply a combined 200 MW of generating capacity in the western state of Zulia. The two &#8230;"
         },
         {
-          "title": "PTTEP targets 2028 start for first of five Malaysian gas fields",
-          "link": "https://splash247.com/pttep-targets-2028-start-for-first-of-five-malaysian-gas-fields/",
-          "published": "Fri, 18 Dec 2026 09:30:00 +0000",
-          "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, with the partners planning to install remotely operated wellhead platforms and lay subsea pipelines &#8230;"
+          "title": "Peter Döhle picks up modern handy bulker",
+          "link": "https://splash247.com/peter-dohle-picks-up-modern-handy-bulker/",
+          "published": "Sun, 20 Dec 2026 20:04:21 +0000",
+          "summary": "German shipowner Peter Döhle Schiffahrts has emerged as the buyer of a modern Japanese-built handymax previously operated by Greece&#8217;s DryDel Shipping, according to shipping market reports. The Hamburg-based outfit has taken over the 2026-built Super Dry, now trading as the Stellar Warrior under the Portuguese flag. Classification society ClassNK lists Peter Döhle as the manager &#8230;"
         },
         {
-          "title": "Vår Energi keeps COSL semisub busy into 2028",
-          "link": "https://splash247.com/var-energi-keeps-cosl-semisub-busy-into-2028/",
-          "published": "Fri, 18 Dec 2026 09:25:00 +0000",
-          "summary": "Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator&#8217;s third option extends the rig’s firm employment into the second quarter of 2028. Three further six-month options remain, which could keep the unit working for Vår Energi into the final quarter of &#8230;"
+          "title": "COSCO lines up $1.2bn car carrier spree",
+          "link": "https://splash247.com/cosco-lines-up-1-2bn-car-carrier-spree/",
+          "published": "Sun, 20 Dec 2026 19:51:06 +0000",
+          "summary": "China’s COSCO Shipping Specialized Carriers has set aside up to RMB8.1bn ($1.21bn) for nine of the largest car carriers on the market. The Shanghai-listed arm of state-owned shipping giant COSCO has secured board approval for a series of LNG dual-fuel 11,000 ceu newbuildings at two domestic shipyards. Guangzhou Shipyard International will build six of the &#8230;"
         },
         {
-          "title": "DOF adds subsea installation job to 2027 backlog",
-          "link": "https://splash247.com/dof-adds-subsea-installation-job-to-2027-backlog/",
-          "published": "Fri, 18 Dec 2026 09:20:00 +0000",
-          "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a further 30 days. DOF’s Atlantic subsea division will handle the &#8230;"
+          "title": "Keppel nets $470m from first leg of rig sell-off",
+          "link": "https://splash247.com/keppel-nets-470m-from-first-leg-of-rig-sell-off/",
+          "published": "Sun, 20 Dec 2026 19:50:19 +0000",
+          "summary": "Singapore’s Keppel has completed the $957m sale of six working jackups to an offshore fund backed by US investment giant Apollo. Keppel subsidiary RigCo received about $940m at closing, with a further payment of up to $16m tied to the charter status of the rigs. Keppel and Apollo put up equal amounts of cash for &#8230;"
         },
         {
-          "title": "Chinese railway engineering giant lands four-ship offshore order",
-          "link": "https://splash247.com/chinese-railway-engineering-giant-lands-four-ship-offshore-order/",
-          "published": "Fri, 18 Dec 2026 09:15:00 +0000",
-          "summary": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in Wuhan to build four 5,000-tonne-class multipurpose offshore platform support and engineering vessels. The ships will be constructed at &#823"
+          "title": "Equinor pushes ahead with Barents Sea FPSO plans",
+          "link": "https://splash247.com/equinor-pushes-ahead-with-barents-sea-fpso-plans/",
+          "published": "Sun, 20 Dec 2026 19:49:50 +0000",
+          "summary": "Norwegian energy giant Equinor and its partners have agreed to move the Wisting oil project forward with an FPSO and a new pipeline that could also enable gas exports from the nearby Johan Castberg field. The line would carry gas from Wisting to Snøhvit via Johan Castberg in the Barents Sea. The two licence groups &#8230;"
         },
         {
-          "title": "Germany threatens shadow fleet boardings",
-          "link": "https://splash247.com/germany-threatens-shadow-fleet-boardings/",
-          "published": "Fri, 18 Dec 2026 08:15:49 +0000",
-          "summary": "Germany has signalled its willingness to board uncooperative Russian shadow fleet vessels as European countries weigh measures to slow Moscow’s maritime trade through the Baltic Sea, while uncertainty surrounds whether planned Christmas ceasefires between Russia and Ukraine will extend to shipping in the Black Sea. German interior minister Alexander Dobrindt said yesterday that boarding operations"
+          "title": "Skyborn set to replace Ørsted on 1GW Polish offshore wind project",
+          "link": "https://splash247.com/skyborn-set-to-replace-orsted-on-1gw-polish-offshore-wind-project/",
+          "published": "Sun, 20 Dec 2026 19:48:00 +0000",
+          "summary": "Danish offshore wind giant Ørsted has agreed to sell its 50% stake in Poland’s 1,045MW Baltica 3 project to joint venture partner PGE, which has already lined up a buyer for the holding. The Polish utility said it had signed a separate deal to sell the entire stake to Skyborn Renewables, part of BlackRock’s Global &#8230;"
         }
       ]
     },
@@ -193,45 +193,45 @@
       "count": 7,
       "items": [
         {
-          "title": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
-          "link": "https://seekingalpha.com/news/4684807-senate-passes-farm-bill-allowing-year-round-e15-gasoline-trump-says-he-will-sign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 19 Dec 2026 20:25:49 -0500",
+          "title": "RF Industries Q4 2026 Earnings Preview",
+          "link": "https://seekingalpha.com/news/4684359-rf-industries-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 20 Dec 2026 17:35:00 -0500",
           "summary": ""
         },
         {
-          "title": "China cancels Dune premieres over costume inspired by Dalai Lama",
-          "link": "https://seekingalpha.com/news/4684849-china-cancels-dune-premieres-costume-inspired-dalai-lama?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 19 Dec 2026 17:49:33 -0500",
+          "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
+          "link": "https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 20 Dec 2026 17:15:51 -0500",
           "summary": ""
         },
         {
-          "title": "Trump's decision to start Iran war to be probed by Senate Democrats",
-          "link": "https://seekingalpha.com/news/4684848-trumps-decision-start-iran-war-probed-by-senate-democrats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 19 Dec 2026 17:14:48 -0500",
+          "title": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model?",
+          "link": "https://seekingalpha.com/news/4684878-sa-asks-who-would-be-most-impacted-by-nvidias-new-revenue-sharing-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 20 Dec 2026 17:05:01 -0500",
           "summary": ""
         },
         {
-          "title": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises",
-          "link": "https://seekingalpha.com/news/4684761-real-estate-stocks-rise-alongside-broader-markets-2027-may-hold-positive-surprises?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 19 Dec 2026 12:00:32 -0500",
+          "title": "Musk plans to remove engagement metrics from X’s main feed in design overhaul",
+          "link": "https://seekingalpha.com/news/4684879-musk-plans-to-remove-engagement-metrics-from-x-s-main-feed-in-design-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 20 Dec 2026 16:54:51 -0500",
           "summary": ""
         },
         {
-          "title": "Hims & Hers adds Novo's Glemway as new weight loss option",
-          "link": "https://seekingalpha.com/news/4684847-hims-and-hers-adds-novo-glemway-new-weight-loss-option?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 19 Dec 2026 11:07:54 -0500",
+          "title": "SpaceX scrubs Starship Flight 16 after ground system propellant leak",
+          "link": "https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 20 Dec 2026 15:55:40 -0500",
           "summary": ""
         },
         {
-          "title": "Insider trades: Walt Disney, Adobe, Costco among notable names",
-          "link": "https://seekingalpha.com/news/4684659-insider-trades-walt-disney-adobe-costco-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 19 Dec 2026 11:03:08 -0500",
+          "title": "AI boom masks rising stock market volatility, with peak expected in late 2027: SocGen",
+          "link": "https://seekingalpha.com/news/4684876-ai-boom-masks-rising-stock-market-volatility-with-peak-expected-in-late-2027-socgen?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 20 Dec 2026 15:47:15 -0500",
           "summary": ""
         },
         {
-          "title": "Anthropic boosting safeguards for using Claude in AI research",
-          "link": "https://seekingalpha.com/news/4684845-anthropic-boosting-safeguards-using-claude-ai-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 19 Dec 2026 10:53:29 -0500",
+          "title": "SA Asks: Which biotechs are most likely to be acquired near term?",
+          "link": "https://seekingalpha.com/news/4684875-sa-asks-which-biotechs-are-most-likely-to-be-acquired-near-term?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 20 Dec 2026 15:06:36 -0500",
           "summary": ""
         }
       ]
@@ -299,6 +299,42 @@
       "count": 8,
       "items": [
         {
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "published": "Sun, 20 Dec 2026 17:05:00 GMT",
+          "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+        },
+        {
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+          "published": "Sun, 20 Dec 2026 16:45:00 GMT",
+          "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+        },
+        {
+          "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+          "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+          "published": "Sun, 20 Dec 2026 15:01:00 GMT",
+          "summary": "Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year."
+        },
+        {
+          "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+          "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+          "published": "Sun, 20 Dec 2026 14:59:00 GMT",
+          "summary": "All investors want for Christmas is to break even in December."
+        },
+        {
+          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+          "published": "Sun, 20 Dec 2026 14:00:00 GMT",
+          "summary": "“I cannot get my head around spending.”"
+        },
+        {
+          "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+          "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+          "published": "Sun, 20 Dec 2026 13:00:00 GMT",
+          "summary": "Contrarian analysts continue to believe the market’s trend is down"
+        },
+        {
           "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
           "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
           "published": "Sat, 19 Dec 2026 23:00:00 GMT",
@@ -309,42 +345,6 @@
           "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
           "published": "Sat, 19 Dec 2026 22:00:00 GMT",
           "summary": "“He’s promised to pay me back in full by the end of March.”"
-        },
-        {
-          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-          "published": "Sat, 19 Dec 2026 22:00:00 GMT",
-          "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
-        },
-        {
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "published": "Sat, 19 Dec 2026 21:30:00 GMT",
-          "summary": "“I’m referring to banks and other institutions being cyber attacked.”"
-        },
-        {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-          "published": "Sat, 19 Dec 2026 20:15:00 GMT",
-          "summary": "“I cannot get my head around spending.”"
-        },
-        {
-          "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-          "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-          "published": "Sat, 19 Dec 2026 20:00:00 GMT",
-          "summary": "‘I left the jewelry box at my father’s house for personal reasons’"
-        },
-        {
-          "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-          "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-          "published": "Sat, 19 Dec 2026 19:31:00 GMT",
-          "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says."
-        },
-        {
-          "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
-          "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-          "published": "Sat, 19 Dec 2026 15:13:00 GMT",
-          "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything."
         }
       ]
     },
@@ -352,49 +352,55 @@
       "source": "Financial Times",
       "url": "https://www.ft.com/rss/home",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "items": [
         {
-          "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
-          "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-          "published": "Sat, 19 Dec 2026 22:08:57 GMT",
-          "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs"
+          "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+          "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+          "published": "Sun, 20 Dec 2026 11:00:01 GMT",
+          "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending"
         },
         {
-          "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-          "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-          "published": "Sat, 19 Dec 2026 11:00:00 GMT",
-          "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic"
+          "title": "China’s AI industry is in a dark mood",
+          "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+          "published": "Sun, 20 Dec 2026 18:00:01 GMT",
+          "summary": "Setbacks severely dented the ability to keep pace with increasingly powerful American models"
         },
         {
-          "title": "The big cultural quiz of 2026",
-          "link": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
-          "published": "Sat, 19 Dec 2026 05:00:20 GMT",
-          "summary": "From AI to ET, Dylan to ‘Devil Woman’, SZA to Spider-Man: how well do you remember this year’s art, books, movies and music?"
+          "title": "Europe warned of threat to tax revenues from AI revolution",
+          "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+          "published": "Sun, 20 Dec 2026 05:00:02 GMT",
+          "summary": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn"
         },
         {
-          "title": "Santa Claude is coming to town. No more checking it twice",
-          "link": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
-          "published": "Sat, 19 Dec 2026 05:00:41 GMT",
-          "summary": "The end of having to fill in online forms is AI’s greatest gift to us"
+          "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+          "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
+          "published": "Sun, 20 Dec 2026 20:30:37 GMT",
+          "summary": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise"
         },
         {
-          "title": "Be a Buffett of ideas",
-          "link": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
-          "published": "Sat, 19 Dec 2026 05:00:30 GMT",
-          "summary": "Contempt for novelty is even more important in intellectual life than in investment"
+          "title": "Has Australia’s economic luck finally run out?",
+          "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+          "published": "Mon, 21 Dec 2026 00:40:10 GMT",
+          "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027"
         },
         {
-          "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-          "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
-          "published": "Sat, 19 Dec 2026 05:00:30 GMT",
-          "summary": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions"
+          "title": "The economics of Manchester United’s decline",
+          "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+          "published": "Sun, 20 Dec 2026 12:00:01 GMT",
+          "summary": "The fall of a footballing giant reveals the costs of a broken production function"
         },
         {
-          "title": "China pulls first screenings of ‘Dune: Part Three’",
-          "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
-          "published": "Sat, 19 Dec 2026 11:39:02 GMT",
-          "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes"
+          "title": "US intelligence points to Russia in deadly Serbian blast",
+          "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+          "published": "Sun, 20 Dec 2026 18:28:16 GMT",
+          "summary": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27"
+        },
+        {
+          "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+          "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+          "published": "Sun, 20 Dec 2026 19:36:20 GMT",
+          "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers"
         }
       ]
     },
