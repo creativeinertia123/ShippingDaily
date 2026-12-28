@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-27T02:22:11+00:00",
-  "take": "Iraq's push to lift its OPEC+ quota to 5.9 million bpd, alongside U.S. deals underpinning a 10 million bpd capacity target by 2030–2032, keeps medium-term Basrah crude supply risk firmly on the radar and argues for caution in length further out the curve. Crude has already given back the war premium after tanker attacks and reported strikes on Saudi energy facilities sparked a rally, a reminder that geopolitical spikes are being sold into rather than chased. The FT's report of the longest global real house-price losing streak since 2008 is the macro thread to watch, as softer household balance sheets and rate strain feed through to diesel and gasoline demand expectations. Positioning looks light and headline-driven rather than inventory-led, with no fresh EIA stock data in today's flow to anchor conviction. The cross-market link sits in products: any renewed Middle East risk premium would lift gasoil and jet cracks faster than bunker, tightening the gasoil–HSFO spread that drives scrubber economics and refining margins. Watch for follow-through on tanker attack reports and Saudi facility headlines over the next 24 hours, plus whether Iraq's quota lobbying draws any OPEC+ response.",
+  "generated_at_utc": "2026-12-28T02:44:00+00:00",
+  "take": "Iraq’s push for a 5.9 million bpd OPEC+ quota alongside U.S. deals targeting a 10 million bpd capacity by 2030–2032 matters because it signals medium-term supply ambition that could undermine the group’s cohesion and cap the back end of the crude curve. Sanctions now covering a fifth of global crude tanker capacity, per Clarksons Research, is the freight story that matters most, fragmenting the fleet, inflating tonne-miles and keeping clean and dirty tanker rates structurally bid even as headline crude gives back its war premium after the tanker attacks. The positioning angle is thin over the holiday period, with the war premium already unwound by Wednesday and no fresh inventory data to anchor length, so traders are marking time rather than adding risk. The cross-market link sits in the sanctioned tonnage itself: restricted tanker supply raises the cost of moving crude and products, which feeds directly into bunker and gasoil differentials and widens the arbitrage between compliant and non-compliant barrels. Watch for any escalation in Cuba-bound enforcement risks flagged by Ambrey, further signals on U.S.–Iran talks after the reported Vance–Bessent channel, and whether the tanker-attack risk premium re-enters crude once liquidity returns after the holiday lull.",
   "feeds": [
     {
       "source": "EIA Today in Energy",
@@ -70,8 +70,57 @@
       "source": "Splash247",
       "url": "https://splash247.com/feed/",
       "ok": true,
-      "count": 0,
-      "items": []
+      "count": 8,
+      "items": [
+        {
+          "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+          "link": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+          "published": "Thu, 24 Dec 2026 15:44:18 +0000",
+          "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first &#8230;"
+        },
+        {
+          "title": "Eldorado Drilling strikes deal for SFL semisub",
+          "link": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+          "published": "Thu, 24 Dec 2026 15:40:11 +0000",
+          "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end &#8230;"
+        },
+        {
+          "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+          "link": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
+          "published": "Thu, 24 Dec 2026 15:34:37 +0000",
+          "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed &#8230;"
+        },
+        {
+          "title": "Shearwater finds buyer for two idle seismic vessels",
+          "link": "https://splash247.com/shearwater-finds-buyer-for-two-idle-seismic-vessels/",
+          "published": "Thu, 24 Dec 2026 15:30:36 +0000",
+          "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the ships, the buyer or their next assignment. The sale, for an undisclosed &#8230;"
+        },
+        {
+          "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+          "link": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
+          "published": "Thu, 24 Dec 2026 15:25:33 +0000",
+          "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and orders for long-lead equipment. SLB OneSubsea will &#8230;"
+        },
+        {
+          "title": "Sanctions now cover a fifth of global crude tanker capacity",
+          "link": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
+          "published": "Wed, 23 Dec 2026 20:54:21 +0000",
+          "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, published on Tuesday, put the proportion of global shipping tonnage subject to individual sanctions listings at &#8230;"
+        },
+        {
+          "title": "Cuba-bound shipping faces mounting US enforcement risks",
+          "link": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/",
+          "published": "Wed, 23 Dec 2026 20:40:17 +0000",
+          "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement activity beyond conventional oil tanker operations to include containerised fuel shipmen"
+        },
+        {
+          "title": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
+          "link": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime/",
+          "published": "Wed, 23 Dec 2026 20:37:31 +0000",
+          "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker specialist, is expected to close towards the end of &#8230;"
+        }
+      ]
     },
     {
       "source": "Ship & Bunker",
@@ -144,45 +193,45 @@
       "count": 7,
       "items": [
         {
-          "title": "Gold to bounce back in 2027 after record selloff: FT survey",
-          "link": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 26 Dec 2026 14:25:10 -0500",
+          "title": "Trump blasts chip export bill but lets it become law",
+          "link": "https://seekingalpha.com/news/4686759-trump-blasts-chip-export-bill-but-lets-it-become-law?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 27 Dec 2026 18:53:49 -0500",
           "summary": ""
         },
         {
-          "title": "Renault says no driving of certain Alpine A390s due to fire risk",
-          "link": "https://seekingalpha.com/news/4686748-renault-grounds-certain-alpine-a390s-over-fire-risk?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 26 Dec 2026 12:46:31 -0500",
+          "title": "Trump calls the Fed America's 'biggest and most dangerous enemy'",
+          "link": "https://seekingalpha.com/news/4686758-trump-calls-the-fed-americas-biggest-and-most-dangerous-enemy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 27 Dec 2026 18:32:22 -0500",
           "summary": ""
         },
         {
-          "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
-          "link": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 26 Dec 2026 11:41:57 -0500",
+          "title": "SA Asks: What's the best-positioned AI developer stock right now?",
+          "link": "https://seekingalpha.com/news/4686757-sa-asks-whats-the-best-positioned-ai-developer-stock-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 27 Dec 2026 17:42:31 -0500",
           "summary": ""
         },
         {
-          "title": "Rogers says customer data exposed in cyberattack: Canadian Press",
-          "link": "https://seekingalpha.com/news/4686746-rogers-says-customer-data-exposed-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 26 Dec 2026 10:45:41 -0500",
+          "title": "Vance, Bessent proposed direct Iran talks 'to avoid escalation': report",
+          "link": "https://seekingalpha.com/news/4686756-vance-bessent-proposed-direct-iran-talks-to-avoid-esclation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 27 Dec 2026 16:46:17 -0500",
           "summary": ""
         },
         {
-          "title": "China pledges retaliatory measures if U.S. enacts chip export bill",
-          "link": "https://seekingalpha.com/news/4686745-china-vows-retaliatory-moves-over-us-chip-export-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 26 Dec 2026 10:14:15 -0500",
+          "title": "Trump faces pushback on potential Cuba action as Navy warship off coast",
+          "link": "https://seekingalpha.com/news/4686755-trump-faces-pushback-potential-cuba-action-navy-warship-off-coast?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 27 Dec 2026 16:07:54 -0500",
           "summary": ""
         },
         {
-          "title": "Notable healthcare headlines for the week: UnitedHealth, Amgen and Novartis in focus",
-          "link": "https://seekingalpha.com/news/4686686-notable-healthcare-headlines-for-the-week-unitedhealth-amgen-and-novartis-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 26 Dec 2026 09:05:45 -0500",
+          "title": "Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report",
+          "link": "https://seekingalpha.com/news/4686754-trump-says-chip-bill-would-lead-inevitable-chinese-attack-taiwan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 27 Dec 2026 15:26:50 -0500",
           "summary": ""
         },
         {
-          "title": "Trump: Ukraine will soon receive U.S. air defense interceptors",
-          "link": "https://seekingalpha.com/news/4686744-trump-ukraine-will-soon-get-us-air-defense-interceptors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Sat, 26 Dec 2026 09:03:03 -0500",
+          "title": "Disney's 'Avengers' dominates Christmas weekend box office",
+          "link": "https://seekingalpha.com/news/4686753-disneys-avengers-dominates-christmas-weekend-box-office?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Sun, 27 Dec 2026 14:10:07 -0500",
           "summary": ""
         }
       ]
@@ -250,52 +299,52 @@
       "count": 8,
       "items": [
         {
-          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-          "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-          "published": "Sat, 26 Dec 2026 19:58:00 GMT",
-          "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
-        },
-        {
-          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-          "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-          "published": "Sat, 26 Dec 2026 19:30:00 GMT",
-          "summary": "“Her employer does not offer any retirement plan.”"
-        },
-        {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-          "published": "Sat, 26 Dec 2026 19:15:00 GMT",
-          "summary": "“I cannot get my head around spending.”"
+          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+          "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+          "published": "Mon, 28 Dec 2026 01:02:00 GMT",
+          "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”"
         },
         {
           "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
           "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "published": "Sat, 26 Dec 2026 18:45:00 GMT",
+          "published": "Mon, 28 Dec 2026 00:30:00 GMT",
           "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
         },
         {
-          "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-          "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-          "published": "Sat, 26 Dec 2026 18:38:00 GMT",
-          "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop."
+          "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+          "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+          "published": "Mon, 28 Dec 2026 00:15:00 GMT",
+          "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”"
         },
         {
-          "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-          "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-          "published": "Sat, 26 Dec 2026 18:30:00 GMT",
-          "summary": "“We’re both married, and over the decades we’ve raised children.”"
+          "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+          "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+          "published": "Sun, 27 Dec 2026 22:56:00 GMT",
+          "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason."
         },
         {
-          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-          "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-          "published": "Sat, 26 Dec 2026 18:15:00 GMT",
-          "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
+          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+          "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+          "published": "Sun, 27 Dec 2026 21:54:00 GMT",
+          "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
         },
         {
-          "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-          "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-          "published": "Sat, 26 Dec 2026 18:12:00 GMT",
-          "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
+          "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+          "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+          "published": "Sun, 27 Dec 2026 18:29:00 GMT",
+          "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead"
+        },
+        {
+          "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+          "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+          "published": "Sun, 27 Dec 2026 17:00:00 GMT",
+          "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
+        },
+        {
+          "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+          "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+          "published": "Sun, 27 Dec 2026 16:45:00 GMT",
+          "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
         }
       ]
     },
@@ -306,52 +355,52 @@
       "count": 8,
       "items": [
         {
-          "title": "Global real house prices suffer longest losing streak since 2008",
-          "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
-          "published": "Sat, 26 Dec 2026 14:00:09 GMT",
-          "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies"
+          "title": "Trump says China export controls bill will become law without his signature",
+          "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+          "published": "Sun, 27 Dec 2026 23:35:47 GMT",
+          "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US"
         },
         {
-          "title": "Japan’s infrastructure ‘time bombs’",
-          "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
-          "published": "Sun, 27 Dec 2026 02:00:10 GMT",
-          "summary": "Deadly Saitama sinkhole highlights danger of ageing sewers, bridges and tunnels"
+          "title": "US builds up military presence near Cuba as speculation of strike mounts",
+          "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+          "published": "Sun, 27 Dec 2026 22:38:57 GMT",
+          "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises"
         },
         {
-          "title": "Stop checking your phone and embrace Twixtmas",
-          "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
-          "published": "Sat, 26 Dec 2026 05:00:20 GMT",
-          "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible"
+          "title": "Can a bit more discipline liberate me in 2027?",
+          "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
+          "published": "Sun, 27 Dec 2026 05:00:20 GMT",
+          "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free"
         },
         {
-          "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-          "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-          "published": "Sat, 26 Dec 2026 13:23:33 GMT",
-          "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water"
+          "title": "AI debt insurance cost surges to record level",
+          "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "published": "Sun, 27 Dec 2026 17:00:00 GMT",
+          "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks"
         },
         {
-          "title": "Amazon falls further behind Starlink in satellite internet race",
-          "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-          "published": "Sat, 26 Dec 2026 05:00:10 GMT",
-          "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin"
+          "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+          "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+          "published": "Sun, 27 Dec 2026 05:00:20 GMT",
+          "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound"
         },
         {
-          "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
-          "link": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
-          "published": "Sat, 26 Dec 2026 05:00:20 GMT",
-          "summary": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters"
+          "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+          "link": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+          "published": "Sun, 27 Dec 2026 19:00:00 GMT",
+          "summary": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand"
         },
         {
-          "title": "China on course for $300bn tax record after crackdown on wealthy",
-          "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
-          "published": "Sat, 26 Dec 2026 05:00:20 GMT",
-          "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues"
+          "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+          "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+          "published": "Sun, 27 Dec 2026 05:00:11 GMT",
+          "summary": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss"
         },
         {
-          "title": "Luxury yachts prove no safe harbour from cyber attack",
-          "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
-          "published": "Sat, 26 Dec 2026 05:00:10 GMT",
-          "summary": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail"
+          "title": "HSBC cracks down on property loans in Hong Kong",
+          "link": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+          "published": "Mon, 28 Dec 2026 01:31:51 GMT",
+          "summary": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals"
         }
       ]
     },
