@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T04:35:51+00:00",
-  "take": "The US goods trade deficit hit a record $162.7bn in November as Gulf Coast crude exports slumped under the weight of high tanker rates that drove away Asian buyers, a reminder that freight economics are now directly rationing US barrel clearing and will keep a lid on export-driven draws in the new year. That same freight signal is reinforced on the macro side by the Cuba escalation, with MarketWatch flagging that nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets, so any disruption to that chokepoint risks stranding barrels and building a domestic supply glut even as Trump gives Havana a \"short\" window to negotiate. The positioning angle cuts the other way on gas: Europe's Russian LNG ban has arrived with gas storage at a five-year low and the last two Yamal cargoes already en route, tightening the LNG backdrop just as ADNOC L&S splashes $525m on a VLGC quartet and Argentina's $51bn Vaca Muerta LNG programme courts Patagonian buy-in, so the arbitrage between seaborne gas and oil-linked product cracks is where the relative-value trade sits. Cross-market, watch gasoil versus bunker spreads as the freight-driven crude export slump and the gas storage squeeze pull in opposite directions on middle distillates, whilst the Top Ships suezmax sale at roughly $31m in a $70m related-party deal offers a read on secondhand tanker values against those elevated rates. Iraq's refusal to leave OPEC despite being denied a bigger quota by Saudi Arabia is the quiet bullish anchor for the crude curve, and India's record 51.69GW of renewable additions is the structural bearish counterweight to watch into 2027. Next 24 hours: any concrete Cuba shipping disruption or negotiation headline, the first Gulf Coast export and tanker-rate prints for signs the Asian buyer strike is easing, and whether European gas storage draws accelerate now that Russian LNG is gone.",
+  "generated_at_utc": "2026-12-30T03:20:20+00:00",
+  "take": "The API's reported 8.5 million barrel build in US crude stocks for the week to 25 December is the number that matters this morning, a chunky contra-seasonal surge that will pressure WTI flat price and the front spreads unless the EIA confirms otherwise, whilst the wider backdrop of $680 billion in extra fuel costs paid by energy importers this year and crippled Russian refining capacity keeps product cracks structurally supported. On the freight side, the Saudi coalition's mass casualty strike on a Houthi-held Red Sea port city and Riyadh's preparation for its Yemen war to run well into 2027 keep Red Sea transit risk premium alive, which transmits directly into tonne-miles and bunker demand via Cape rerouting, even as the newbuilding flow continues apace with PIL's two additional 13,000 teu LNG dual-fuel boxships at Hudong-Zhonghua and Samudera's Japanese order. Positioning-wise, an 8.5 million barrel crude build into year-end is a clear signal that length is being shed or that refinery runs have softened, and with the EIA print due imminently traders should treat any confirmation as a cue to flatten front-month length rather than fade it. The cross-market link to watch is gasoil versus bunker: European gas still sets marginal power and refining economics even as renewables cut power prices, so any further strength in gas feeds through to diesel cracks and, with a lag, to VLSFO and HSFO bunker values just as scrubber economics are being reassessed. In the next 24 hours watch the EIA inventory data for confirmation of the API build, the US-Cuba escalation rhetoric after Trump's claim of \"extremely good talks\" and the brief spike on Monday's strikes, and whether Houthi retaliation against Saudi Red Sea infrastructure materialises, which would be the trigger for a fresh freight and crude risk premium.",
   "feeds": [
     {
       "source": "EIA Today in Energy",
@@ -17,52 +17,52 @@
       "count": 8,
       "items": [
         {
-          "title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
-          "link": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
-          "published": "Mon, 28 Dec 2026 18:00:00 -0600",
-          "summary": "At a time when the commercial attractiveness of developing Europe’s own natural gas resources is at its highest in years, one of the continent’s most ambitious offshore exploration campaigns appears to be losing the interest of international oil majors. On December 24, Greece’s Helleniq Energy announced it had agreed to acquire ExxonMobil’s entire 70% interest in the Southwest Crete concession, br"
+          "title": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+          "link": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+          "published": "Tue, 29 Dec 2026 18:00:00 -0600",
+          "summary": "Saudi Arabia needs to recover some of the leverage it has lost to the Houthis before it negotiates a truce, and it is preparing for its war in Yemen to last well into 2027. In November, Saudi officials briefed Western officials that they were expecting up to six more months of fighting. With the Houthis now in control of Yemen's Red Sea coastline, threatening both Saudi oil exports and the surviva"
         },
         {
-          "title": "Why Iraq Won't Leave OPEC in 2027",
-          "link": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
-          "published": "Mon, 28 Dec 2026 17:00:00 -0600",
-          "summary": "Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied. Baghdad is bluffing, however. It pumped 280,000 barrels per day over its limit in November, is already close to the most it can sustain by the International Energy Agency's count, and is"
+          "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+          "link": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
+          "published": "Tue, 29 Dec 2026 17:00:00 -0600",
+          "summary": "Following the 3 January removal of President Nicolás Maduro, the resuscitation of Venezuela’s oil and gas sector has stood front and centre in U.S. President Donald Trump’s vision of an ‘Americas’ bloc that operates directly under Washington’s influence. This, in turn, forms one part of his reimagining of the world into three blocs, as analysed in full in my brand-new book on the great oil market "
         },
         {
-          "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
-          "link": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
-          "published": "Mon, 28 Dec 2026 16:00:00 -0600",
-          "summary": "The last two cargoes of liquefied natural gas from Novatek’s Yamal LNG facility have left Russia and are en route to the European Union in what would be the last deliveries of Russian LNG to the bloc before a ban enters into effect on Friday. The timing could not have been worse. According to ship-tracking data compiled by Bloomberg, one of the tankers is nearly there: the Georgiy Ushakov recently"
+          "title": "API Sees US Crude Inventories Surging",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+          "published": "Tue, 29 Dec 2026 16:19:00 -0600",
+          "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. In the week prior, US crude oil inventories rose 2.484 million barrels. Commercial crude oil inventories excluding the SPR have lost almost 38 million barrels over the last 37 weeks, but have gained nearly 12 million from start to finish thi"
         },
         {
-          "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
-          "link": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
-          "published": "Mon, 28 Dec 2026 14:00:00 -0600",
-          "summary": "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastructure, too. At the end of November, Argentina’s YPF, Italy’s Eni, and Abu Dhabi’s XRG took the final investment decision for Argentina LNG, a $51-billion integrated export project,"
+          "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+          "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+          "published": "Tue, 29 Dec 2026 16:00:00 -0600",
+          "summary": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the UN Mike Waltz, Cuba presented a threat to U.S. Gulf Coast refineries and export terminals. Energy analysts have doubts—and"
         },
         {
-          "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
-          "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
-          "published": "Mon, 28 Dec 2026 13:30:00 -0600",
-          "summary": "The U.S. goods trade deficit hit an all-time high of $162.7 billion in November, the same month crude exports from the Gulf Coast slumped as high tanker rates drove away Asian buyers. The gap between the goods the U.S. imports and those it exports widened by $13 billion from October, according to an advance estimate the Census Bureau released Monday. Exports fell by $6.6 billion, and imports rose "
+          "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+          "link": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
+          "published": "Tue, 29 Dec 2026 15:00:00 -0600",
+          "summary": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries. The energy price spike this year, triggered by the U.S-Israel attacks on Iran and the subsequent closure of the Strait of Hormuz, made energy "
         },
         {
-          "title": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
-          "link": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html",
-          "published": "Mon, 28 Dec 2026 13:00:00 -0600",
-          "summary": "For retail investors, the past two years have been dominated by a global bet on America’s mega-cap technology stocks. But leading fund managers have a different message for 2027. The AI boom may continue, but the era of easy money is over. Rather than chasing overvalued hyperscalers and tech infrastructure, investors are rotating towards AI beneficiaries and eyeing Europe as the winning diversifie"
+          "title": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
+          "published": "Tue, 29 Dec 2026 14:39:00 -0600",
+          "summary": "Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening. The casualty toll has soared throughout the day amid a large local emergency response. A Houthi spokesman said at least 35 people were killed, and another 12 wounded, when an airstrike hit Mocha. The death toll could rise given the level of destruction, and the fac"
         },
         {
-          "title": "India Adds Record Renewable Energy Capacity in 2026",
-          "link": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html",
-          "published": "Mon, 28 Dec 2026 12:30:00 -0600",
-          "summary": "India has installed a record-high renewable energy capacity in 2026, led by solar power additions, the Indian Ministry of New and Renewable Energy said in its Year-End Review 2026. India added 51.69 gigawatts (GW) of renewable energy between January and November, up from 44.58 GW renewable power capacity added in the same period of 2025, according to data from the ministry. Solar power led the sur"
+          "title": "Colombia Turns to More Imported LNG as Domestic Production Falls",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
+          "published": "Tue, 29 Dec 2026 14:30:00 -0600",
+          "summary": "Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial operations expected to begin in February 2027. Colombia is increasingly turning to imported natural gas as its own production declines, with another dry season threatening to push gas demand even higher. Colombia's marketed gas production ave"
         },
         {
-          "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
-          "link": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
-          "published": "Mon, 28 Dec 2026 12:00:00 -0600",
-          "summary": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accords-based foreign policy in the Middle East, it makes perfect sense for Washington to combine the two elements wherever possible. That is, to bring U.S. expertise, technology and mo"
+          "title": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
+          "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html",
+          "published": "Tue, 29 Dec 2026 14:00:00 -0600",
+          "summary": "Europe has spent years arguing about whether renewable electricity is cheap while repeatedly allowing expensive gas to determine what much of its electricity costs. Those are different questions. Wind and solar can reduce average wholesale prices without eliminating exposure to the next gas shock. A system can become cleaner and cheaper while remaining dangerously sensitive to a fuel it uses less "
         }
       ]
     },
@@ -72,6 +72,30 @@
       "ok": true,
       "count": 8,
       "items": [
+        {
+          "title": "PIL adds to Hudong-Zhonghua newbuild series",
+          "link": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
+          "published": "Tue, 29 Dec 2026 16:40:28 +0000",
+          "summary": "Singapore&#8217;s Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week&#8217;s agreement involving the Shanghai yard and China Shipbuilding Trading, adding to four sister vessels contracted in January. No price or "
+        },
+        {
+          "title": "Samudera extends newbuild push with Japanese boxship deal",
+          "link": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
+          "published": "Tue, 29 Dec 2026 16:35:35 +0000",
+          "summary": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, with the first scheduled for completion by the end of 2029 and the second in 2030. No price &#8230;"
+        },
+        {
+          "title": "Aker Solutions scores Equinor platform revamp work",
+          "link": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
+          "published": "Tue, 29 Dec 2026 16:32:44 +0000",
+          "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to the platform’s processing facilities to handle production from the Linnorm and Mistral Sør subsea developments at Haltenbanken. The &#8230;"
+        },
+        {
+          "title": "TGS bags fresh West African seismic work",
+          "link": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
+          "published": "Tue, 29 Dec 2026 16:30:11 +0000",
+          "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry out an ocean bottom node (OBN) survey starting in the first quarter of next year. The &#8230;"
+        },
         {
           "title": "Norway’s Eitzen hands shipping reins to next generation",
           "link": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/",
@@ -95,30 +119,6 @@
           "link": "https://splash247.com/cadeler-lines-up-two-vessels-for-european-foundation-job/",
           "published": "Mon, 28 Dec 2026 16:56:51 +0000",
           "summary": "BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The Oslo- and New York-listed contractor will deploy two vessels, including one of its newbuild A-class units, for the installation of large monopiles &#8230;"
-        },
-        {
-          "title": "Seagems builds on Brazilian contract haul",
-          "link": "https://splash247.com/seagems-builds-on-brazilian-contract-haul/",
-          "published": "Mon, 28 Dec 2026 16:53:59 +0000",
-          "summary": "Brazilian subsea contractor Seagems has lined up additional work for its pipelay support vessel Jade ahead of the vessel’s four-year charter with Petrobras. The joint venture between Oslo-listed Paratus Energy Services and Malaysia’s Vantris Energy has received a conditional award worth around $30m from an unnamed international energy company. The subsea installation campaign offshore Brazil &#823"
-        },
-        {
-          "title": "South Korea sweetens newbuild financing for smaller shipowners",
-          "link": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/",
-          "published": "Mon, 28 Dec 2026 08:14:41 +0000",
-          "summary": "South Korea is stepping up financial incentives for smaller domestic shipowners to order vessels at home, offering preferential borrowing terms alongside an expansion of state-backed shipbuilding guarantees. The Korea Ocean Business Corporation (KOBC) unveiled measures on Monday under which smaller shipping companies contracting vessels at domestic small and midsized yards could qualify for loan-t"
-        },
-        {
-          "title": "Wilson goes bigger with Indian newbuild quartet",
-          "link": "https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet/",
-          "published": "Mon, 28 Dec 2026 08:07:40 +0000",
-          "summary": "Norwegian shortsea shipping heavyweight Wilson has extended its newbuilding drive in India, turning to Swan Defence and Heavy Industries for four ships that will become the largest in its fleet. The Bergen-based owner has contracted four 9,000 dwt methanol-ready dry cargo vessels at the Pipavav shipyard, with the first ship due within 27 months and &#8230;"
-        },
-        {
-          "title": "ADNOC L&S splashes $525m on VLGC quartet",
-          "link": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
-          "published": "Mon, 28 Dec 2026 08:01:01 +0000",
-          "summary": "Abu Dhabi-listed ADNOC Logistics &#38; Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company said that all four ships, equivalent to an average investment of around $131m per unit, are earmarked for immediate employment &#8230;"
         }
       ]
     },
@@ -193,45 +193,45 @@
       "count": 7,
       "items": [
         {
-          "title": "Jensen Huang gifts Nvidia shares to foundation started by him and his wife",
-          "link": "https://seekingalpha.com/news/4687061-jensen-huang-gifts-nvidia-shares-foundation-started-by-him-and-his-wife?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Mon, 28 Dec 2026 18:11:31 -0500",
+          "title": "Consumer sector IPOs to watch for in 2027",
+          "link": "https://seekingalpha.com/news/4686969-consumer-sector-ipos-to-watch-for-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Tue, 29 Dec 2026 06:30:50 -0500",
           "summary": ""
         },
         {
-          "title": "Verastem enrolls first-line pancreatic cancer patients in late-stage VS-7375 trial",
-          "link": "https://seekingalpha.com/news/4687060-verastem-enrolls-first-line-pancreatic-cancer-patients-in-late-stage-vs-7375-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Mon, 28 Dec 2026 17:54:56 -0500",
+          "title": "VanEck Vectors Short Municipal Index ETF declares monthly distribution of $0.0422",
+          "link": "https://seekingalpha.com/news/4687101-vaneck-vectors-short-municipal-index-etf-declares-monthly-distribution-of-00422?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Tue, 29 Dec 2026 03:18:44 -0500",
           "summary": ""
         },
         {
-          "title": "Southland secures NYSE American compliance extension through March 2028",
-          "link": "https://seekingalpha.com/news/4687059-southland-secures-nyse-american-compliance-extension-through-march-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Mon, 28 Dec 2026 17:24:30 -0500",
+          "title": "VanEck Vectors Short High-Yield Municipal Index ETF declares monthly distribution of $0.0680",
+          "link": "https://seekingalpha.com/news/4687100-vaneck-vectors-short-high-yield-municipal-index-etf-declares-monthly-distribution-of-00680?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Tue, 29 Dec 2026 03:18:17 -0500",
           "summary": ""
         },
         {
-          "title": "Block gets preliminary court approval for $150M shareholder suit settlement",
-          "link": "https://seekingalpha.com/news/4687058-block-gets-preliminary-court-approval-for-150m-shareholder-suit-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Mon, 28 Dec 2026 16:57:39 -0500",
+          "title": "VanEck Vectors Preferred Securities Ex Financials ETF declares monthly distribution of $0.0837",
+          "link": "https://seekingalpha.com/news/4687099-vaneck-vectors-preferred-securities-ex-financials-etf-declares-monthly-distribution-of-00837?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Tue, 29 Dec 2026 03:17:42 -0500",
           "summary": ""
         },
         {
-          "title": "Medical Properties Trust closes on $866M credit facility refinancing",
-          "link": "https://seekingalpha.com/news/4687055-medical-properties-trust-closes-on-866m-credit-facility-refinancing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Mon, 28 Dec 2026 16:43:13 -0500",
+          "title": "VanEck Vectors Long Municipal Index ETF declares monthly distribution of $0.0562",
+          "link": "https://seekingalpha.com/news/4687098-vaneck-vectors-long-municipal-index-etf-declares-monthly-distribution-of-00562?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Tue, 29 Dec 2026 03:16:43 -0500",
           "summary": ""
         },
         {
-          "title": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing",
-          "link": "https://seekingalpha.com/news/4687054-ocean-power-technologies-receives-nyse-notice-over-delayed-quarterly-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Mon, 28 Dec 2026 16:42:31 -0500",
+          "title": "VanEck Vectors Moody’s Analytics IG Corporate Bond ETF declares monthly distribution of $0.0919",
+          "link": "https://seekingalpha.com/news/4687097-vaneck-vectors-moodys-analytics-ig-corporate-bond-etf-declares-monthly-distribution-of-00919?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Tue, 29 Dec 2026 03:16:12 -0500",
           "summary": ""
         },
         {
-          "title": "Azitra receives NYSE American noncompliance notice over stockholders' equity shortfall",
-          "link": "https://seekingalpha.com/news/4687057-azitra-receives-nyse-american-noncompliance-notice-over-stockholders-equity-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "published": "Mon, 28 Dec 2026 16:37:54 -0500",
+          "title": "VanEck Vectors Moody’s Analytics BBB Corporate Bond ETF declares monthly distribution of $0.0973",
+          "link": "https://seekingalpha.com/news/4687096-vaneck-vectors-moodys-analytics-bbb-corporate-bond-etf-declares-monthly-distribution-of-00973?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "published": "Tue, 29 Dec 2026 03:15:24 -0500",
           "summary": ""
         }
       ]
@@ -242,6 +242,12 @@
       "ok": true,
       "count": 8,
       "items": [
+        {
+          "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+          "published": "Tue, 29 Dec 2026 19:00:00 GMT",
+          "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations"
+        },
         {
           "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
           "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
@@ -283,12 +289,6 @@
           "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
           "published": "Wed, 9 Dec 2026 19:00:00 GMT",
           "summary": "Federal Reserve issues FOMC statement"
-        },
-        {
-          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
-          "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
         }
       ]
     },
@@ -299,52 +299,52 @@
       "count": 8,
       "items": [
         {
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "published": "Tue, 29 Dec 2026 04:25:00 GMT",
-          "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+          "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+          "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+          "published": "Wed, 30 Dec 2026 01:45:00 GMT",
+          "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”"
         },
         {
-          "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
-          "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-          "published": "Tue, 29 Dec 2026 02:39:00 GMT",
-          "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
+          "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+          "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+          "published": "Wed, 30 Dec 2026 01:33:00 GMT",
+          "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say."
         },
         {
-          "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-          "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-          "published": "Tue, 29 Dec 2026 01:30:00 GMT",
-          "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
-        },
-        {
-          "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+          "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
           "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-          "published": "Tue, 29 Dec 2026 01:15:00 GMT",
+          "published": "Wed, 30 Dec 2026 00:00:00 GMT",
           "summary": "“He has given them until March 2027 to move out.”"
         },
         {
-          "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-          "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-          "published": "Tue, 29 Dec 2026 00:50:00 GMT",
-          "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch."
+          "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+          "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+          "published": "Tue, 29 Dec 2026 23:45:00 GMT",
+          "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
         },
         {
-          "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-          "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-          "published": "Mon, 28 Dec 2026 20:59:00 GMT",
-          "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence."
+          "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+          "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+          "published": "Tue, 29 Dec 2026 23:11:00 GMT",
+          "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals."
         },
         {
-          "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-          "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-          "published": "Mon, 28 Dec 2026 20:55:00 GMT",
-          "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut"
+          "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+          "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+          "published": "Tue, 29 Dec 2026 19:33:00 GMT",
+          "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution."
         },
         {
-          "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-          "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-          "published": "Mon, 28 Dec 2026 19:31:00 GMT",
-          "summary": "When picking dividend stocks, look beyond simply the yield"
+          "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+          "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+          "published": "Tue, 29 Dec 2026 18:43:00 GMT",
+          "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all."
+        },
+        {
+          "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+          "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+          "published": "Tue, 29 Dec 2026 18:05:00 GMT",
+          "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death"
         }
       ]
     },
@@ -355,52 +355,52 @@
       "count": 8,
       "items": [
         {
-          "title": "Trump set for showdown with Congress over Cuba strikes",
-          "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-          "published": "Tue, 29 Dec 2026 00:52:44 GMT",
-          "summary": "Democrats promise motion to curtail military force, setting up clash over president’s powers"
+          "title": "Trump says US in ‘extremely good talks’ with Cuba",
+          "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+          "published": "Wed, 30 Dec 2026 02:07:42 GMT",
+          "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes"
         },
         {
-          "title": "US gives Cuba a ‘short’ window to negotiate after strikes",
-          "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
-          "published": "Mon, 28 Dec 2026 18:48:58 GMT",
-          "summary": "President declines to set out demands but threatens further military action if Havana resists talks"
+          "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+          "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+          "published": "Tue, 29 Dec 2026 22:53:18 GMT",
+          "summary": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’"
         },
         {
-          "title": "How Trump’s Cuba campaign unfolded",
-          "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
-          "published": "Mon, 28 Dec 2026 21:35:27 GMT",
-          "summary": "President has had communist island in his sights since US forces captured Venezuela’s Maduro in January"
+          "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+          "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+          "published": "Tue, 29 Dec 2026 18:00:09 GMT",
+          "summary": "Incoming party has no sure-fire way to halt strikes until budget showdown in mid-March, analysts say"
         },
         {
-          "title": "The six leaders running Cuba",
-          "link": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
-          "published": "Tue, 29 Dec 2026 02:22:58 GMT",
-          "summary": "Communist regime’s complex power structure has hampered negotiations with the US"
+          "title": "Cuba — and Trump’s craving to appear strong",
+          "link": "https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1",
+          "published": "Tue, 29 Dec 2026 11:41:24 GMT",
+          "summary": "The world should be on notice about the US president’s escalating bias for chaos"
         },
         {
-          "title": "The Cuban drones that the US claimed were a threat",
-          "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
-          "published": "Mon, 28 Dec 2026 15:46:07 GMT",
-          "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited"
+          "title": "US attack prompts Cuban clampdown on dissidents",
+          "link": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+          "published": "Tue, 29 Dec 2026 18:23:10 GMT",
+          "summary": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength"
         },
         {
-          "title": "Trump’s Cuban fireworks are a gamble",
-          "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
-          "published": "Mon, 28 Dec 2026 12:39:45 GMT",
-          "summary": "Will the leadership in Havana retaliate or dig in?"
+          "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+          "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+          "published": "Tue, 29 Dec 2026 19:28:17 GMT",
+          "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers"
         },
         {
-          "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
-          "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
-          "published": "Tue, 29 Dec 2026 01:00:01 GMT",
-          "summary": "CSI 300 index on track for its biggest annual slide since the pandemic"
+          "title": "FBI investigates theft of Google’s state of the art AI model",
+          "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+          "published": "Tue, 29 Dec 2026 19:11:29 GMT",
+          "summary": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning"
         },
         {
-          "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
-          "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
-          "published": "Mon, 28 Dec 2026 17:30:29 GMT",
-          "summary": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown"
+          "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+          "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+          "published": "Tue, 29 Dec 2026 18:15:47 GMT",
+          "summary": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9"
         }
       ]
     },
